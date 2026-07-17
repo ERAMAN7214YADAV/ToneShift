@@ -44,21 +44,6 @@ st.markdown("""
 
 st.markdown("---")
 
-# st.markdown(
-#     """
-#     <h1 style='text-align:center; color:#4F8BF9;'>
-#         ✍️ ToneShift
-#     </h1>
-
-#     <h4 style='text-align:center; color:gray;'>
-#         Audience-Aware AI Rewriter using Google Gemini
-#     </h4>
-
-#     """,
-#     unsafe_allow_html=True
-# )
-
-# st.markdown("---")
 st.markdown(
     """
     <div class="title-box">
@@ -156,15 +141,6 @@ if st.button(
 
         col1, col2 = st.columns(2)
 
-        # with col1:
-        #     st.subheader("📄 Original Text")
-        #     st.write(text)
-
-        # with col2:
-        #     st.markdown("## ✨ Rewritten Text")
-        #     st.write(response)
-        col1, col2 = st.columns(2)
-
         with col1:
             st.markdown("### 📄 Original Text")
 
@@ -244,12 +220,7 @@ if st.button(
             use_container_width=True
         )
 
-        # with btn2:
-        #     st.button(
-        #         "📋 Copy",
-        #         disabled=True,
-        #         use_container_width=True
-        #     )
+        
         st.divider()
         st.markdown("## 🔄 Back Translation")
 
