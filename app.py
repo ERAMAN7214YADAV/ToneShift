@@ -48,7 +48,7 @@ st.markdown(
     """
     <div class="title-box">
         <h1>✍️ ToneShift</h1>
-        <p>Audience-Aware AI Rewriter using Google Gemini</p>
+        <p>Audience-Aware AI Rewriter</p>
     </div>
     """,
     unsafe_allow_html=True
